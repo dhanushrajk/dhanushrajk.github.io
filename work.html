@@ -1,714 +1,486 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Hayit Concepts</title>
-
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="" />
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
-
-	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content="" />
-	<meta property="og:image" content="" />
-	<meta property="og:url" content="" />
-	<meta property="og:site_name" content="" />
-	<meta property="og:description" content="" />
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
-
-	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-	<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Flexslider  -->
-	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Flaticons  -->
-	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-	<!-- Owl Carousel -->
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
-
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<style>
-		#myImg {
-			border-radius: 5px;
-			cursor: pointer;
-			transition: 0.3s;
-		}
-
-		#myImg:hover {
-			opacity: 0.7;
-		}
-
-		/* The Modal (background) */
-		.modal {
-			display: none;
-			/* Hidden by default */
-			position: fixed;
-			/* Stay in place */
-			z-index: 1;
-			/* Sit on top */
-			padding-top: 100px;
-			/* Location of the box */
-			left: 0;
-			top: 0;
-			width: 100%;
-			/* Full width */
-			height: 100%;
-			/* Full height */
-			overflow: visible;
-			/* Enable scroll if needed */
-			background-color: rgb(0, 0, 0);
-			/* Fallback color */
-			background-color: rgba(0, 0, 0, 0.9);
-			/* Black w/ opacity */
-		}
-
-		/* Modal Content (image) */
-		.modal-content {
-			/* margin: auto; */
-			display: block;
-			/* width: 80%;
-			max-width: 700px;
-			height: 100%; */
-		}
-
-		/* Caption of Modal Image */
-		#caption {
-			margin: auto;
-			display: block;
-			width: 80%;
-			max-width: 700px;
-			text-align: center;
-			color: #ccc;
-			padding: 10px 0;
-			height: 150px;
-		}
-
-		/* Add Animation */
-		.modal-content,
-		#caption {
-			-webkit-animation-name: zoom;
-			-webkit-animation-duration: 0.6s;
-			animation-name: zoom;
-			animation-duration: 0.6s;
-		}
-
-		@-webkit-keyframes zoom {
-			from {
-				-webkit-transform: scale(0)
-			}
-
-			to {
-				-webkit-transform: scale(1)
-			}
-		}
-
-		@keyframes zoom {
-			from {
-				transform: scale(0)
-			}
-
-			to {
-				transform: scale(1)
-			}
-		}
-
-		/* The Close Button */
-		.close {
-			position: absolute;
-			top: 15px;
-			right: 35px;
-			color: #f1f1f1;
-			font-size: 40px;
-			font-weight: bold;
-			transition: 0.3s;
-		}
-
-		.close:hover,
-		.close:focus {
-			color: #bbb;
-			text-decoration: none;
-			cursor: pointer;
-		}
-
-		/* 100% Image Width on Smaller Screens */
-		@media only screen and (max-width: 700px) {
-			.modal-content {
-				width: 100%;
-			}
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Albums — HAYIT CONCEPTS</title>
+  <meta name="description" content="Browse architectural and construction project albums by Hayit Concepts across Kerala, Tamil Nadu, and Karnataka.">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/hayit-modern.css">
 </head>
 
-
 <body>
-	<div id="colorlib-page">
-		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle"><i></i></a>
-		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
-			<a href="index.html">
-				<div style="padding-bottom: 30px;">
-					<img src="images/logoTs2.png" alt="alternatetext"
-						style="margin-left: auto;margin-right: auto;display: block;height: 150px;">
-				</div>
-			</a>
-			<nav id="colorlib-main-menu" role="navigation">
-				<ul>
-					<li><a href="index.html">Home</a></li>
-					<li class="colorlib-active"><a href="work.html">Project</a></li>
-					<li><a href="about.html">About</a></li>
-					<li><a href="contact.html">Contact</a></li>
-				</ul>
-			</nav>
-
-			<div class="colorlib-footer">
-				<p><small> &copy;
-						<script>document.write(new Date().getFullYear());</script> by HAYIT CONCEPTS | all rights
-						reserved
-					</small></p>
-				<ul>
-					<li><a
-							href="https://m.facebook.com/profile.php?id=100063530817220&eav=AfYamgxmj7B08_G03AJhSEfbPPOHHAnzqqnF4U0jsh5ad7_KtWlDT4UuIft4S7IAZ0U&tsid=0.032366736823712494&source=result"><i
-								class="icon-facebook2"></i></a></li>
-					<li><a
-							href="https://www.google.com/maps/place/hayit+concepts/@11.2490219,75.7707101,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba659d3dc665f55:0xdaa53bd6be702811!8m2!3d11.2490219!4d75.7728988!16s%2Fg%2F11fpsb_ctw"><i
-								style="font-size:18px" class="fa fa-map-marker"></i></a></li>
-					<li><a href="https://instagram.com/hayit_concepts?igshid=YmMyMTA2M2Y="><i
-								class="icon-instagram"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/hayit-concepts-996a471a8"><i
-								class="icon-linkedin2"></i></a></li>
-				</ul>
-			</div>
-
-		</aside>
-
-		<div id="colorlib-main">
-			<div class="colorlib-work">
-				<div class="colorlib-narrow-content">
-					<div id="myModal" class="modal">
-						<span class="close">&times;</span>
-						<img class="modal-content" style="object-fit: contain;
-						height: 100%;
-						width: inherit;background-color: transparent;" id="img01">
-						<div id="caption"></div>
-					</div>
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box"
-							data-animate-effect="fadeInLeft">
-							<h2 class="colorlib-heading">Our Project</h2>
-						</div>
-					</div>
-					<div class="row row-bottom-padded-md">
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">MADATHILAKATH</h4>
-						<p style="padding-left:10px;padding-right: 10px;">Nestled among the breath-taking natural beauty
-							of Kerala. Returning to earthen materiality shields, inspires and excites us more. Through
-							defying its context, it creates just visual relief from the unyielding concrete cuboids that
-							characterize the Kerala's horizon. In which walls and roofs made with an inspired dreams.
-							The house offers. thousand seven hundred and sixty five square feet living space with an
-							addition of hundred and thirty square feet water body.</p>
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<!-- <div class="project" style="background-image: url(images/webste/edt/work3.jpg);">
-							</div> -->
-							<img id="myImg" src="images/webste/edt/work3.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/webste/edt/work2.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/webste/edt/work1.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/webste/edt/work4.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/webste/edt/work6.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/webste/edt/work5.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/IMG_20240612_112953 (1).jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/IMG_20230627_180340 (1).jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/IMG_20230627_183344.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-						</div>
-
-
-
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">Penta duö</h4>
-						<p style="padding-left:10px;padding-right: 10px;">We happily represent our ceased work “Penta
-							Duo”, aresidence that transcends boundaries and define modern living. From the initial
-							concept to the last finishing touches, every step of the path has been meticulously planned
-							and executed with precision.
-							“Penta duö” is a unique concept that embodies a harmonious fusion of two distinct design
-							elements within a framework five key considerations. These considerations could encompass
-							various aspects of architectural design, such as form, function, sustainability, aesthetics,
-							and cultural relevance, among others.
-							The panoramic view highlights the spectacular classic home located in Tirur, Kerala,
-							showcasing its timeless charm. Team Hayit is honored to represent ‘Jihad’s Home’ featuring a
-							one-car garage, spacious guest and family living areas, a generous dining space,
-							floor-to-ceiling windows, and five bedrooms, each with an attached bath areas. The house
-							offers three thousand eight hundred square feet with a courtyard open on two sides.
-						</p>
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/residence/jihad/17EDdw2.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-						<!-- <div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/work8.jpeg);">
-							</div>
-						</div> -->
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/3.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/11.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/6.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/15.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/7edt.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/5.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/2.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/20.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/19.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/jihad/22.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">The One |</h4>
-						<p style="padding-left:10px;padding-right: 10px;">A symphony of style, substance, and
-							productivity featuring 4 bedrooms,4 bathrooms with living and dining space flow effortlessly
-							to the open kitchen area in over 2443 sqft on an almost 12 cents of land. Each bedrooms
-							offers breathtaking views of the surrounding landscape, making it easy to wakeup feeling
-							refreshed and inspired.
-						</p>
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/residence/shanif/fnl ff.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-						<!-- <div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/work8.jpeg);">
-							</div>
-						</div> -->
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/shanif/13.jpg" alt="img" class="project"
-								style="object-fit: none;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/shanif/1.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/shanif/2.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/shanif/3.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">CHETHAN COORG </h4>
-						<p style="padding-left:10px;padding-right: 10px;">Welcome to the exquisite guest house nestled
-							with in the western ghats mountain range of Madikeri. With its a open concept design and
-							abundant natural light. This guest house offers a seamless flow throughout the living areas
-							including a well appointed pantry and dining space. Adjacent to the main residence,a
-							detached guest house awaits,offering breathtaking roof top views of the mountains and tea
-							gardens
-						</p>
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/residence/chedhan/4.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-						<!-- <div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/work8.jpeg);">
-							</div>
-						</div> -->
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/chedhan/1h.jpg" alt="img" class="project"
-								style="object-fit: none;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/chedhan/3 h.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">House of Mr.siraj
-						</h4>
-						<!-- <p style="padding-left:10px;padding-right: 10px;">We happily represent our ceased work “Penta
-							Duo”, aresidence that transcends boundaries and define modern living. From the initial
-							concept to the last finishing touches, every step of the path has been meticulously planned
-							and executed with precision.
-							“Penta duö” is a unique concept that embodies a harmonious fusion of two distinct design
-							elements within a framework five key considerations. These considerations could encompass
-							various aspects of architectural design, such as form, function, sustainability, aesthetics,
-							and cultural relevance, among others.
-							The panoramic view highlights the spectacular classic home located in Tirur, Kerala,
-							showcasing its timeless charm. Team Hayit is honored to represent ‘Jihad’s Home’ featuring a
-							one-car garage, spacious guest and family living areas, a generous dining space,
-							floor-to-ceiling windows, and five bedrooms, each with an attached bath areas. The house
-							offers three thousand eight hundred square feet with a courtyard open on two sides.
-						</p> -->
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/residence/siraj/siraj 2.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-						<!-- <div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/work8.jpeg);">
-							</div>
-						</div> -->
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/siraj/si 12_Photo - 3swing.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/siraj/si 12_Photo - 4swing.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/siraj/bed 1_Photo - 7.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/siraj/si 12_Photo - 8.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/siraj/si 12_Photo - 1.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/siraj/si 12_Photo - 2.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">Cave'</h4>
-						<p style="padding-left:10px;padding-right: 10px;">Welcome to a one-of-a-kind residence that
-							captures the essence of its surrounding. Nestled in the heart of calicut. This residence
-							boasts with living and kitchen-diner, four bedrooms and bath attached with the thoughtful
-							floor plan. This multi storied home works great for all needs and generations.
-						</p>
-						<P style="padding-left:10px;padding-right: 10px;">Foyer • Formal living • 4 beds • 4 bath •
-							Kitchen-diner • Courtyards • 2100 SQFT</P>
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/residence/ajy/ajy 2.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/ajy/r32r3r/we_11 - Photo.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/ajy/r32r3r/we_13 - Photo.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">Urumb</h4>
-						<!-- <p style="padding-left:10px;padding-right: 10px;">Welcome to a one-of-a-kind residence that
-							captures the essence of its surrounding. Nestled in the heart of calicut. This residence
-							boasts with living and kitchen-diner, four bedrooms and bath attached with the thoughtful
-							floor plan. This multi storied home works great for all needs and generations.
-						</p> -->
-						<!-- <P style="padding-left:10px;padding-right: 10px;">Foyer • Formal living • 4 beds • 4 bath • Kitchen-diner • Courtyards • 2100 SQFT</P> -->
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/residence/meeran/kj.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/meeran/fgf_9 - Photo - Copy.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/meeran/][[.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/meeran/bhh.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/meeran/fna_3 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/meeran/ljl.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/residence/meeran/fna_2 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">A workspace that's a
-							work of art</h4>
-						<p style="padding-left:10px;padding-right: 10px;">Step into a realm where architectural
-							sophistication meets artistic finesse, providing an elegant environment that inspires
-							brilliance and innovation.
-							In our elegantly designed office, every detail is a work of art, seamlessly blending
-							functionality with aesthetic beauty to nurture creativity and productivity.
-							Our space is a testament to seemless fusion of art and architecture, offering an elegant and
-							inspiring atmosphere for visionary thinking.
-						</p>
-						<!-- <P style="padding-left:10px;padding-right: 10px;">Foyer • Formal living • 4 beds • 4 bath • Kitchen-diner • Courtyards • 2100 SQFT</P> -->
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/commercial/stedylink/ekm 3.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 11.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 14.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 15.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 16.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 4.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 5.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 6.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/stedylink/ekm 7.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<h4 style="padding-left:10px;font-weight: 800;text-decoration: underline;">Motorhouse Garage</h4>
-						<!-- <p style="padding-left:10px;padding-right: 10px;">Step into a realm where architectural
-							sophistication meets artistic finesse, providing an elegant environment that inspires
-							brilliance and innovation.
-							In our elegantly designed office, every detail is a work of art, seamlessly blending
-							functionality with aesthetic beauty to nurture creativity and productivity.
-							Our space is a testament to seemless fusion of art and architecture, offering an elegant and
-							inspiring atmosphere for visionary thinking.
-						</p> -->
-						<!-- <P style="padding-left:10px;padding-right: 10px;">Foyer • Formal living • 4 beds • 4 bath • Kitchen-diner • Courtyards • 2100 SQFT</P> -->
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft" ,>
-							<img id="myImg" src="images/commercial/workshop/W1_18 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;height: 500px;">
-
-						</div>
-
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/workshop/EX H_1 - Photo.jpg" alt="img"
-								class="project" style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/workshop/EX H_1 - Photo (3).jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/workshop/W1_13 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/workshop/W1_14 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/workshop/W1_15 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-							<img id="myImg" src="images/commercial/workshop/W1_11 - Photo.jpg" alt="img" class="project"
-								style="object-fit: cover;">
-
-						</div>
-						
-
-
-					</div>
-				</div>
-
-				<!-- <div id="get-in-touch" class="colorlib-bg-color">
-					<div class="colorlib-narrow-content">
-						<div class="row">
-							<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-								<h2>Get in Touch!</h2>
-							</div>
-						</div>
-						<div class="row">
-							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box"
-								data-animate-effect="fadeInLeft">
-								<p class="colorlib-lead">Separated they live in Bookmarksgrove right at the coast of the
-									Semantics, a large language ocean.</p>
-								<p><a href="#" class="btn btn-primary btn-learn">Contact me!</a></p>
-							</div>
-
-						</div>
-					</div>
-				</div> -->
-			</div>
-		</div>
-		<!-- The Modal -->
-
-		<script>
-			// Get the modal
-			var modal = document.getElementById("myModal");
-
-			document.querySelectorAll('.project').forEach(function (image) {
-				var modalImg = document.getElementById("img01");
-				var captionText = document.getElementById("caption");
-				image.onclick = function () {
-					modal.style.display = "block";
-					modalImg.src = this.src;
-					captionText.innerHTML = this.alt;
-				}
-
-				var span = document.getElementsByClassName("close")[0];
-
-				span.onclick = function () {
-					modal.style.display = "none";
-				}
-			});
-		</script>
-
-		<!-- jQuery -->
-		<script src="js/jquery.min.js"></script>
-		<!-- jQuery Easing -->
-		<script src="js/jquery.easing.1.3.js"></script>
-		<!-- Bootstrap -->
-		<script src="js/bootstrap.min.js"></script>
-		<!-- Waypoints -->
-		<script src="js/jquery.waypoints.min.js"></script>
-		<!-- Flexslider -->
-		<script src="js/jquery.flexslider-min.js"></script>
-		<!-- Sticky Kit -->
-		<script src="js/sticky-kit.min.js"></script>
-		<!-- Owl carousel -->
-		<script src="js/owl.carousel.min.js"></script>
-		<!-- Counters -->
-		<script src="js/jquery.countTo.js"></script>
-
-
-		<!-- MAIN JS -->
-		<script src="js/main.js"></script>
-
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-mark" aria-label="Hayit Concepts Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="1" width="5" height="5" fill="#A87443"/>
+            <rect x="13" y="1" width="5" height="5" fill="#A87443"/>
+            <rect x="2" y="8.5" width="16" height="5" fill="#14161A"/>
+            <rect x="2" y="16" width="5" height="5" fill="#A87443"/>
+            <rect x="13" y="16" width="5" height="5" fill="#A87443"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Hayit Concepts</span>
+          <span class="brand-sub">Architecture &middot; Construction</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html" class="active">Projects</a></li>
+          <li><a href="about.html">Studio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+        <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="9" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button id="drawerClose" class="mobile-drawer-close" aria-label="Close menu">&times;</button>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html"><span>01</span> Home</a></li>
+      <li><a href="work.html"><span>02</span> Projects</a></li>
+      <li><a href="about.html"><span>03</span> Studio</a></li>
+      <li><a href="contact.html"><span>04</span> Contact</a></li>
+    </ul>
+    <div>
+      <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Portfolio Albums</span>
+        <h1 class="display-title">Curated <em>Architectural</em> Albums</h1>
+        <p class="lead-text" style="margin-top: 18px;">
+          Select any project album below to explore its full photography collection in an interactive gallery viewer.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter albums by category">
+          <button class="filter-btn active" data-filter="all">All Albums (9)</button>
+          <button class="filter-btn" data-filter="residential">Residential (7)</button>
+          <button class="filter-btn" data-filter="commercial">Commercial (2)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Albums Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="albums-grid">
+
+          <!-- 01. MADATHILAKATH -->
+          <article
+            id="madathilakath"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open Madathilakath album"
+            data-category="residential"
+            data-title="Madathilakath"
+            data-desc="Nestled among the breathtaking natural beauty of Kerala, returning to earthen materiality shields, inspires, and excites. 1,765 sq.ft of living space complemented by a 130 sq.ft tranquil water body."
+            data-images='["images/webste/edt/work3.jpg","images/webste/edt/work2.jpg","images/webste/edt/work1.jpg","images/webste/edt/work4.jpg","images/webste/edt/work6.jpg","images/webste/edt/work5.jpg","images/IMG_20240612_112953 (1).jpg","images/IMG_20230627_180340 (1).jpg","images/IMG_20230627_183344.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/webste/edt/work3.jpg" alt="Madathilakath Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">9 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">Madathilakath</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">1,765 sq.ft</span>
+                <span class="spec-pill">130 sq.ft Water Body</span>
+                <span class="spec-pill">Kerala</span>
+              </div>
+              <p class="album-excerpt">Earthen laterite walls, raw concrete, and pitched roofs harmonizing with lush Kerala greenery.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. PENTA DUÖ -->
+          <article
+            id="penta-duo"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open Penta Duö album"
+            data-category="residential"
+            data-title="Penta Duö"
+            data-desc="A residence in Tirur, Kerala built on five pillars — form, function, sustainability, aesthetics, and cultural relevance. 3,800 sq.ft featuring floor-to-ceiling windows, dual-open courtyard, and five suites."
+            data-images='["images/residence/jihad/17EDdw2.jpg","images/residence/jihad/3.jpg","images/residence/jihad/11.jpg","images/residence/jihad/6.jpg","images/residence/jihad/15.jpg","images/residence/jihad/7edt.jpg","images/residence/jihad/5.jpg","images/residence/jihad/2.jpg","images/residence/jihad/20.jpg","images/residence/jihad/19.jpg","images/residence/jihad/22.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/residence/jihad/17EDdw2.jpg" alt="Penta Duö Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">11 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">Penta Duö</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">3,800 sq.ft</span>
+                <span class="spec-pill">5 Bedrooms</span>
+                <span class="spec-pill">Tirur, Kerala</span>
+              </div>
+              <p class="album-excerpt">Sculptural twin-gabled tropical residence with dual-open courtyards and expansive glazing.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. THE ONE | -->
+          <article
+            id="the-one"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open The One album"
+            data-category="residential"
+            data-title="The One |"
+            data-desc="A symphony of style, substance, and spatial clarity featuring 4 bedrooms and 4 bathrooms across 2,443 sq.ft on 12 cents of land, with effortless living, dining, and open kitchen flow."
+            data-images='["images/residence/shanif/fnl ff.jpg","images/residence/shanif/13.jpg","images/residence/shanif/1.jpg","images/residence/shanif/2.jpg","images/residence/shanif/3.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/residence/shanif/fnl ff.jpg" alt="The One Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">5 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">The One |</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">2,443 sq.ft</span>
+                <span class="spec-pill">4 Beds &middot; 4 Baths</span>
+                <span class="spec-pill">12 Cents</span>
+              </div>
+              <p class="album-excerpt">Contemporary 4-bedroom sanctuary designed to frame panoramic views from every suite.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. CHETHAN COORG -->
+          <article
+            id="chethan-coorg"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open Chethan Coorg album"
+            data-category="residential"
+            data-title="Chethan Coorg"
+            data-desc="An exquisite mountain retreat nestled in the Western Ghats of Madikeri with an open-concept layout, abundant natural light, and a detached guest house overlooking mountains and tea gardens."
+            data-images='["images/residence/chedhan/4.jpg","images/residence/chedhan/1h.jpg","images/residence/chedhan/3 h.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/residence/chedhan/4.jpg" alt="Chethan Coorg Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">3 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">Chethan Coorg</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">Hill Retreat</span>
+                <span class="spec-pill">Madikeri, Coorg</span>
+              </div>
+              <p class="album-excerpt">Open-concept Western Ghats guest house with breathtaking rooftop views over tea estates.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. HOUSE OF MR. SIRAJ -->
+          <article
+            id="siraj-house"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open House of Mr. Siraj album"
+            data-category="residential"
+            data-title="House of Mr. Siraj"
+            data-desc="Warm contemporary architecture paired with bespoke interior craftsmanship — featuring tranquil swing lounges, tactile finishes, and softly lit private suites designed for everyday calm."
+            data-images='["images/residence/siraj/siraj 2.jpg","images/residence/siraj/si 12_Photo - 3swing.jpg","images/residence/siraj/si 12_Photo - 4swing.jpg","images/residence/siraj/bed 1_Photo - 7.jpg","images/residence/siraj/si 12_Photo - 8.jpg","images/residence/siraj/si 12_Photo - 1.jpg","images/residence/siraj/si 12_Photo - 2.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/residence/siraj/siraj 2.jpg" alt="House of Mr. Siraj Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">7 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">House of Mr. Siraj</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">Arch &amp; Interiors</span>
+                <span class="spec-pill">Bespoke Villa</span>
+              </div>
+              <p class="album-excerpt">Warm modern exterior paired with tranquil swing lounges and curated interior sanctuaries.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06. CAVE' -->
+          <article
+            id="cave"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open Cave album"
+            data-category="residential"
+            data-title="Cave'"
+            data-desc="A one-of-a-kind multi-storied urban residence in the heart of Calicut spanning 2,100 sq.ft with a foyer, formal living, kitchen-diner, internal courtyards, and four attached bedrooms."
+            data-images='["images/residence/ajy/ajy 2.jpg","images/residence/ajy/r32r3r/we_11 - Photo.jpg","images/residence/ajy/r32r3r/we_13 - Photo.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/residence/ajy/ajy 2.jpg" alt="Cave Residence Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">3 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">Cave'</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">2,100 sq.ft</span>
+                <span class="spec-pill">4 Beds &middot; Courtyards</span>
+                <span class="spec-pill">Calicut</span>
+              </div>
+              <p class="album-excerpt">Multi-generational urban residence woven around light-filled internal courtyards.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07. URUMB -->
+          <article
+            id="urumb"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open Urumb album"
+            data-category="residential"
+            data-title="Urumb"
+            data-desc="Bold geometric massing softened by warm architectural lighting, natural textures, and sculpted volumetric facades — an exploration of light and shadow in residential form."
+            data-images='["images/residence/meeran/kj.jpg","images/residence/meeran/fgf_9 - Photo - Copy.jpg","images/residence/meeran/%5D%5B%5B.jpg","images/residence/meeran/bhh.jpg","images/residence/meeran/fna_3 - Photo.jpg","images/residence/meeran/ljl.jpg","images/residence/meeran/fna_2 - Photo.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/residence/meeran/kj.jpg" alt="Urumb Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Residential</span>
+              <span class="album-count-badge">7 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">Urumb</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">Contemporary Villa</span>
+                <span class="spec-pill">Sculpted Form</span>
+              </div>
+              <p class="album-excerpt">Dramatic geometric massing balanced with warm ambient illumination and natural materiality.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08. WORKSPACE THAT'S A WORK OF ART -->
+          <article
+            id="workspace-art"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open A Workspace That's a Work of Art album"
+            data-category="commercial"
+            data-title="A Workspace That's a Work of Art"
+            data-desc="Where architectural sophistication meets artistic finesse. Every detail of this Ernakulam office blends functional precision with sculptural beauty to inspire collaboration."
+            data-images='["images/commercial/stedylink/ekm 3.jpg","images/commercial/stedylink/ekm 11.jpg","images/commercial/stedylink/ekm 14.jpg","images/commercial/stedylink/ekm 15.jpg","images/commercial/stedylink/ekm 16.jpg","images/commercial/stedylink/ekm 4.jpg","images/commercial/stedylink/ekm 5.jpg","images/commercial/stedylink/ekm 6.jpg","images/commercial/stedylink/ekm 7.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/commercial/stedylink/ekm 3.jpg" alt="Commercial Office Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Commercial</span>
+              <span class="album-count-badge">9 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">A Workspace That's a Work of Art</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">Corporate Office</span>
+                <span class="spec-pill">Ernakulam</span>
+              </div>
+              <p class="album-excerpt">A seamless fusion of art and spatial architecture built to elevate creativity and focus.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09. MOTORHOUSE GARAGE -->
+          <article
+            id="motorhouse"
+            class="album-card reveal"
+            tabindex="0"
+            role="button"
+            aria-label="Open Motorhouse Garage album"
+            data-category="commercial"
+            data-title="Motorhouse Garage"
+            data-desc="A bold industrial-modern automotive facility pairing high-bay functional clarity with sleek architectural cladding, dramatic lighting, and refined client hospitality lounges."
+            data-images='["images/commercial/workshop/W1_18 - Photo.jpg","images/commercial/workshop/EX H_1 - Photo.jpg","images/commercial/workshop/EX H_1 - Photo (3).jpg","images/commercial/workshop/W1_13 - Photo.jpg","images/commercial/workshop/W1_14 - Photo.jpg","images/commercial/workshop/W1_15 - Photo.jpg","images/commercial/workshop/W1_11 - Photo.jpg"]'
+          >
+            <div class="album-cover">
+              <img src="images/commercial/workshop/W1_18 - Photo.jpg" alt="Motorhouse Garage Album Cover" loading="lazy" decoding="async">
+              <span class="album-cat-badge">Commercial</span>
+              <span class="album-count-badge">7 Photos</span>
+            </div>
+            <div class="album-body">
+              <h2 class="album-title">Motorhouse Garage</h2>
+              <div class="album-specs">
+                <span class="spec-pill accent">Automotive Facility</span>
+                <span class="spec-pill">Industrial Modern</span>
+              </div>
+              <p class="album-excerpt">High-bay architectural precision with sleek cladding and an elevated client lounge.</p>
+              <div class="album-footer-cta">
+                <span>Open Album</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="eyebrow">Commission Us</span>
+            <h2 class="section-title">Have a Site or <em>Concept</em> in Mind?</h2>
+            <p class="lead-text" style="margin-top: 10px;">Let's craft a bespoke architectural and construction roadmap tailored to your vision.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Start a Conversation &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Full-Screen Album Viewer Modal -->
+  <div id="albumModal" class="album-modal" role="dialog" aria-modal="true" aria-label="Project photo album viewer">
+    <div class="album-modal-header">
+      <div class="album-modal-meta">
+        <h3 id="albumModalTitle">Project Title</h3>
+        <p id="albumModalDesc"></p>
+      </div>
+      <div class="album-modal-controls">
+        <span id="albumCounter" class="album-counter">1 / 1</span>
+        <button id="albumCloseBtn" class="album-close-btn" aria-label="Close album">&times;</button>
+      </div>
+    </div>
+
+    <div class="album-stage-wrap">
+      <button id="albumPrevBtn" class="album-nav-btn album-nav-prev" aria-label="Previous photo">&#8592;</button>
+      <img id="albumStageImg" class="album-stage-img" src="" alt="Album photograph">
+      <button id="albumNextBtn" class="album-nav-btn album-nav-next" aria-label="Next photo">&#8594;</button>
+    </div>
+
+    <div id="albumFilmstrip" class="album-filmstrip" aria-label="Album thumbnails"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-mark">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="1" width="5" height="5" fill="#A87443"/>
+                <rect x="13" y="1" width="5" height="5" fill="#A87443"/>
+                <rect x="2" y="8.5" width="16" height="5" fill="#14161A"/>
+                <rect x="2" y="16" width="5" height="5" fill="#A87443"/>
+                <rect x="13" y="16" width="5" height="5" fill="#A87443"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Hayit Concepts</span>
+              <span class="brand-sub">Architecture &middot; Construction</span>
+            </span>
+          </a>
+          <p style="margin-top: 18px; color: var(--text-secondary); font-size: 0.9rem; max-width: 34ch;">
+            Visionary architectural design, sustainable construction, and curated interiors across Kerala, Tamil Nadu, and Karnataka.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="work.html">Projects Portfolio</a></li>
+            <li><a href="about.html">About Studio</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiry</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Expertise</h5>
+          <ul>
+            <li>Residential Architecture</li>
+            <li>Commercial Spaces</li>
+            <li>Turnkey Construction</li>
+            <li>BIM &amp; 3D Visualization</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Studio Office</h5>
+          <ul>
+            <li>RK Arcade, Chevarambalam PO, Thondayad, Kozhikode, Kerala 673017</li>
+            <li><a href="tel:+919656272829">+91 9656 27 28 29</a></li>
+            <li><a href="mailto:hayitconcepts@gmail.com">hayitconcepts@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year></span> HAYIT CONCEPTS. All rights reserved.</span>
+        <span>Architecture &middot; Planning &middot; Construction</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/hayit-modern.js" defer></script>
 </body>
 
 </html>
